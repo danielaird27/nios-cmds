@@ -1,0 +1,38 @@
+BasedOnStyle: LLVM
+UseTab: Never
+IndentWidth: 4
+TabWidth: 4
+BreakBeforeBraces: Allman
+ColumnLimit: 100
+AccessModifierOffset: -4
+NamespaceIndentation: All
+FixNamespaceComments: False
+PointerAlignment: Left
+AlignConsecutiveMacros: Consecutive
+AlignEscapedNewlines: Left # May need to be changed when updated to v19
+AlignOperands: AlignAfterOperator
+AlignTrailingComments:
+    Kind: Always
+    OverEmptyLines: 2
+AllowShortEnumsOnASingleLine: False
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: False
+ForEachMacros: [RANGES_FOR, FOREACH]
+IncludeBlocks: Regroup
+IndentCaseLabels: True
+InsertNewlineAtEOF: True
+RemoveBracesLLVM: True
+SortIncludes: CaseInsensitive
+SpaceAfterCStyleCast: False
+SpaceAfterLogicalNot: False
+SpaceBeforeAssignmentOperators: True
+SpaceBeforeCaseColon: False
+SpaceBeforeParens: ControlStatements
+SpaceBeforeSquareBrackets: False
+SpaceInEmptyBlock: False
+SpacesInLineCommentPrefix:
+    Minimum: 1
+    Maximum: -1
+SpacesInParens: Never
+SpacesInSquareBrackets: False

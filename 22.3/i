@@ -1,0 +1,5 @@
+echo Copying .vscode folder
+cp -r /mnt/c/nios-cmds/.vscode Embedded/HsMain
+
+echo Copying clang-format
+cp -r /mnt/c/nios-cmds/.clang-format Embedded/HsMain
