@@ -14,12 +14,12 @@ else
     if [[ "$1" == *"c"* ]]; then
         cableNum=${1#*c}
         args+=("--cable")
-        args+=("USB-Blaster [USB-$cableNum]")
+        args+=("$cableNum")
     elif [[ "$2" == *"c"* ]]; then
         cableNum=${2#*c}
-        cable="USB-Blaster [USB-$cableNum]"
+        cable="$cableNum"
         args+=("--cable")
-        args+=("USB-Blaster [USB-$cableNum]")
+        args+=("$cableNum")
     fi
 
     if [[ "$1" == "n" ]]; then

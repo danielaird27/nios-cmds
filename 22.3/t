@@ -15,7 +15,7 @@ else
     if [[ "$1" == *"c"* ]]; then
         cableNum=${1#*c}
         args+=("--cable")
-        args+=("USB-Blaster [USB-$cableNum]")
+        args+=("$cableNum")
     fi
 
     echo $cmd "${args[@]}"
