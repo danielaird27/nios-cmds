@@ -24,6 +24,7 @@ stty sane
 
 echo Removing hello_world.c from example and adding our project source files
 cd ../HsMain
+rm hello_world.c
 
 file="Makefile"
 target="C_SRCS += hello_world.c"
