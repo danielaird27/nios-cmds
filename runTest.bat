@@ -29,4 +29,4 @@ if defined FormFactorLine (
 )
 REM  ------------------------------------------------
 
-start cmd /K py -3.12 C:\IntrospectRepo\DV1600\sw\Pinetree\trunk\SvtPython\runSvtTest.py . --formFactor %FormFactor% --disableCompatibilityCheck
+py -3.12 C:\IntrospectRepo\DV1600\sw\Pinetree\trunk\SvtPython\runSvtTest.py . --formFactor %FormFactor% --disableCompatibilityCheck
